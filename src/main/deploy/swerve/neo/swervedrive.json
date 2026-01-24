@@ -1,8 +1,6 @@
-
-
 {
   "imu": {
-    "type": "navx",
+    "type": "navx_spi",
     "id": 0,
     "canbus": null
   },
@@ -14,7 +12,3 @@
     "backright.json"
   ]
 }
-
-
-
-
